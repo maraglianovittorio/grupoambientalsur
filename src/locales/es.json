@@ -1,0 +1,201 @@
+{
+  "navbar": {
+    "home": "Inicio",
+    "products": "Productos",
+    "services": "Servicios",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "home": {
+    "hero": {
+      "title_1": "Distribuidor oficial",
+      "title_2": "Spill Genie 3T en Argentina",
+      "subtitle": "Soluciones bio-enzimáticas para limpieza, absorción y remediación de hidrocarburos en operaciones industriales."
+    },
+    "about": {
+      "title": "Nosotros",
+      "description": "Somos una empresa argentina dedicada a la comercialización de soluciones bio-enzimáticas para el manejo de hidrocarburos en operaciones industriales. Trabajamos como distribuidor oficial de Spill Genie 3T, una línea de productos fabricados en Estados Unidos con tecnología patentada para limpieza, absorción y remediación de derrames."
+    },
+    "company": {
+      "title": "Nuestra empresa",
+      "description": "Comercializamos en Argentina la línea completa de productos Spill Genie 3T: absorbentes, desengrasantes, limpiadores y mordientes bio-enzimáticos. Acompañamos a nuestros clientes desde la consulta inicial hasta la selección del producto adecuado para su operación.",
+      "features": {
+        "1": {
+          "title": "Absorbentes con bacterias",
+          "description": "SpillSorb absorbe hidrocarburos y los degrada mediante bacterias aeróbicas."
+        },
+        "2": {
+          "title": "Desengrasantes con DST",
+          "description": "Ultimate 3X utiliza tecnología Drop Surface Tension para desengrasar sin solventes."
+        },
+        "3": {
+          "title": "Listado US EPA",
+          "description": "Productos listados en el National Contingency Plan de la US EPA."
+        }
+      }
+    },
+    "action_field": {
+      "title": "Campo de acción",
+      "description": "Los productos Spill Genie 3T se aplican en operaciones donde se manejan hidrocarburos y se requiere limpieza, absorción o remediación."
+    },
+    "cta": {
+      "title": "¿Necesitás asesoramiento técnico?",
+      "subtitle": "Evaluamos tu caso y te recomendamos el producto y procedimiento adecuado.",
+      "button": "Solicitar análisis de factibilidad"
+    },
+    "carousel": {
+      "view_pdf": "Ver ficha técnica",
+      "consult": "Consultar"
+    }
+  },
+  "footer": {
+    "description": "Distribuidor oficial de Spill Genie 3T en Argentina. Productos bio-enzimáticos para limpieza, absorción y remediación de hidrocarburos.",
+    "navigation": "Navegación",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados."
+  },
+  "products": {
+    "spillsorb": {
+      "nombre": "SpillSorb",
+      "descripcionCorta": "Absorbente con bacterias aeróbicas para hidrocarburos. Absorbe y degrada simultáneamente.",
+      "descripcionLarga": "SpillSorb es un absorbente granulado que contiene bacterias aeróbicas seleccionadas para degradar hidrocarburos. Se aplica sobre el derrame, absorbe el contaminante y las bacterias inician la biodegradación in situ. Compatible con suelos, superficies pavimentadas y entornos marinos. Listado en el NCP de la US EPA.",
+      "aplicaciones": ["Industria petroquímica", "Estaciones de servicio", "Talleres mecánicos", "Derrames marinos"]
+    },
+    "ultimate-3x": {
+      "nombre": "Ultimate 3X",
+      "descripcionCorta": "Desengrasante bio-enzimático con tecnología DST. Elimina grasa sin solventes.",
+      "descripcionLarga": "Ultimate 3X es un desengrasante concentrado que utiliza tecnología Drop Surface Tension (DST) para penetrar y levantar grasa e hidrocarburos de superficies sin el uso de solventes. Funciona en frío y no requiere enjuague con agua caliente. Biodegradable y seguro para uso en áreas con desagües.",
+      "aplicaciones": ["Plantas industriales", "Equipos de perforación", "Talleres mecánicos", "Mantenimiento general"]
+    },
+    "greencat": {
+      "nombre": "GreenCat",
+      "descripcionCorta": "Limpiador y mordiente de pH bajo. Prepara superficies metálicas para pintura.",
+      "descripcionLarga": "GreenCat es un limpiador y mordiente de pH bajo diseñado para limpieza industrial y preparación de superficies. Su formulación ácida remove grasa, aceite e hidrocarburos mientras deja la superficie lista para pintura o revestimiento. No daña metales ni superficies tratadas.",
+      "aplicaciones": ["Mantenimiento industrial", "Preparación de superficies", "Limpieza de equipos", "Plantas de proceso"]
+    },
+    "pull-it-out": {
+      "nombre": "Pull It Out",
+      "descripcionCorta": "Removedor de manchas secas de hidrocarburos sobre superficies porosas y no porosas.",
+      "descripcionLarga": "Pull It Out remueve manchas de hidrocarburos ya secas e incrustadas en superficies porosas (concreto, asfalto, piedra) y no porosas. Su formulación bio-enzimática penetra la mancha, la levanta de la superficie y la degrada. No requiere agua a presión ni equipos especiales.",
+      "aplicaciones": ["Estaciones de servicio", "Estacionamientos", "Pisos industriales", "Pavimentos"]
+    }
+  },
+  "fields": {
+    "petrochemical": "Industria petroquímica",
+    "gas_stations": "Estaciones de servicio",
+    "mechanic_shops": "Talleres mecánicos y mantenimiento",
+    "drilling_rigs": "Equipos de perforación",
+    "marinas": "Marinas y astilleros",
+    "industrial_plants": "Plantas industriales",
+    "municipal_apps": "Aplicaciones municipales"
+  },
+  "products_page": {
+    "title": "Productos",
+    "description": "Catálogo de productos Spill Genie 3T: absorbentes, desengrasantes, limpiadores y removedores bio-enzimáticos para hidrocarburos.",
+    "subtitle": "Línea Spill Genie 3T de productos bio-enzimáticos para limpieza, absorción y remediación de hidrocarburos.",
+    "filters": {
+      "todos": "Todos",
+      "absorbente": "Absorbentes",
+      "desengrasante": "Desengrasantes",
+      "limpiador": "Limpiadores",
+      "removedor": "Removedores"
+    },
+    "no_products": "No hay productos para la categoría seleccionada.",
+    "view_all": "Ver todos"
+  },
+  "services_page": {
+    "title": "Servicios",
+    "description": "Cotización online y análisis de factibilidad para productos Spill Genie 3T en Argentina.",
+    "subtitle": "Cotización online y análisis de factibilidad para seleccionar el producto adecuado para tu operación.",
+    "request": "Solicitar este servicio",
+    "unsure": "¿No estás seguro qué producto necesitás?",
+    "unsure_desc": "Contactanos y te asesoramos para encontrar la solución adecuada para tu caso.",
+    "contact": "Contactanos",
+    "items": {
+      "cotizacion-online": {
+        "titulo": "Cotización online",
+        "descripcion": "Solicitá una cotización personalizada de productos Spill Genie 3T. Mediante el formulario de contacto nos brindás la información detallada de tu requerimiento y respondemos con precios y disponibilidad.",
+        "caracteristicas": [
+          "Cotización personalizada según volumen y aplicación",
+          "Información de productos disponibles",
+          "Detalles de logística y entrega"
+        ]
+      },
+      "analisis-factibilidad": {
+        "titulo": "Análisis de factibilidad",
+        "descripcion": "Evaluamos tu caso específico y te indicamos qué producto y procedimiento aplicar. Mediante el formulario de contacto nos describís el tipo de contaminante, volumen, superficie y ubicación, y preparamos un análisis técnico.",
+        "caracteristicas": [
+          "Evaluación del tipo y volumen de contaminante",
+          "Recomendación de producto y dosificación",
+          "Estimación de tiempos de aplicación"
+        ]
+      }
+    }
+  },
+  "about_page": {
+    "title": "Acerca de",
+    "description": "Grupo Ambiental Sur: distribuidor oficial de Spill Genie 3T en Argentina. Cobertura nacional y carta de exclusividad.",
+    "subtitle": "Distribuidor oficial Spill Genie 3T en Argentina",
+    "start": "Inicio de operaciones",
+    "history_body": [
+      "Grupo Ambiental Sur inicia sus operaciones en 2025 como distribuidor oficial en Argentina de la línea Spill Genie 3T, fabricada en Estados Unidos por 3T Remediation.",
+      "Nuestro foco es la comercialización y asesoramiento técnico de productos bio-enzimáticos para limpieza, absorción y remediación de hidrocarburos en operaciones industriales."
+    ],
+    "coverage": "Cobertura nacional",
+    "coverage_desc": "Operamos en todo el territorio argentino, con logística adaptada al volumen y urgencia de cada operación.",
+    "certified": "Distribución oficial certificada",
+    "certified_desc": "Somos distribuidor oficial autorizado por Spill Genie 3T para comercializar su línea de productos bio-enzimáticos en Argentina. Los productos Spill Genie 3T están listados en el National Contingency Plan (NCP) de la US EPA.",
+    "certified_note": "Documentación de distribución oficial disponible bajo solicitud.",
+    "need_advice": "¿Necesitás asesoramiento?",
+    "need_advice_desc": "Contactanos para una cotización o análisis de factibilidad de tu caso."
+  },
+  "contact_page": {
+    "title": "Conversemos sobre tu proyecto",
+    "subtitle": "Nuestro equipo está listo para ayudarte con soluciones biotecnológicas innovadoras y sostenibles.",
+    "description": "Contactá a Grupo Ambiental Sur para consultas técnicas, cotizaciones y asesoramiento en remediación biotecnológica.",
+    "info": "Información de contacto",
+    "info_desc": "Estamos disponibles para responder consultas y coordinar la evaluación de tu sitio.",
+    "address_title": "Dirección",
+    "address_val": "Av. Biotecnología 123\nCiudad Científica, CP 12345",
+    "phone_title": "Teléfono",
+    "email_title": "Email",
+    "hours_title": "Horarios",
+    "hours_val": "Lun - Vie: 9:00 - 18:00\nSábados: 9:00 - 13:00",
+    "whatsapp_btn": "Contactar por WhatsApp",
+    "send_inquiry": "Enviá tu consulta",
+    "form": {
+      "name": "Nombre completo *",
+      "name_placeholder": "Tu nombre",
+      "email": "Email *",
+      "email_placeholder": "ejemplo@nombreempresa.com",
+      "phone": "Teléfono",
+      "phone_placeholder": "+54 ...",
+      "company": "Empresa / Organización",
+      "company_placeholder": "Nombre de la empresa",
+      "subject": "Asunto *",
+      "subject_select": "Seleccione un asunto",
+      "subject_general": "Consulta General",
+      "subject_quote": "Solicitud de Cotización",
+      "subject_support": "Soporte Técnico",
+      "subject_other": "Otro",
+      "message": "Mensaje *",
+      "message_placeholder": "Contanos tu necesidad en detalle...",
+      "submit": "Enviar por Email",
+      "submit_whatsapp": "Enviar por WhatsApp",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado exitosamente! Nos pondremos en contacto pronto.",
+      "error": "Hubo un problema al enviar tu mensaje. Intentá nuevamente o escribinos por WhatsApp.",
+      "val_name": "Ingresá tu nombre completo",
+      "val_email": "Ingresá un email válido",
+      "val_subject": "Seleccioná o escribí un asunto",
+      "val_message": "El mensaje debe tener al menos 10 caracteres"
+    }
+  },
+  "not_found": {
+    "title": "Página no encontrada",
+    "description": "La ruta solicitada no existe. Volvé al inicio para seguir navegando en Grupo Ambiental Sur.",
+    "h1": "Esta página no existe",
+    "p": "Puede que el enlace esté desactualizado o que la URL se haya escrito de forma incorrecta.",
+    "btn": "Volver al inicio"
+  }
+}

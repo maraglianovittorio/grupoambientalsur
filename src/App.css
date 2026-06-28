@@ -1,0 +1,13 @@
+.App {
+  min-height: 100vh;
+  background-color: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.dark .App {
+  background-color: #111827;
+}
+
+main {
+  min-height: calc(100vh - 80px);
+}

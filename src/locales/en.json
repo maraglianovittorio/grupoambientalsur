@@ -1,0 +1,201 @@
+{
+  "navbar": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title_1": "Official Distributor",
+      "title_2": "Spill Genie 3T in Argentina",
+      "subtitle": "Bio-enzymatic solutions for cleaning, absorption, and remediation of hydrocarbons in industrial operations."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "We are an Argentine company dedicated to the commercialization of bio-enzymatic solutions for the management of hydrocarbons in industrial operations. We work as the official distributor of Spill Genie 3T, a line of products manufactured in the United States with patented technology for cleaning, absorption, and spill remediation."
+    },
+    "company": {
+      "title": "Our Company",
+      "description": "We distribute the complete line of Spill Genie 3T products in Argentina: bio-enzymatic absorbents, degreasers, cleaners, and etchants. We guide our clients from the initial assessment through product selection to ensure optimal operational fit.",
+      "features": {
+        "1": {
+          "title": "Absorbents with Bacteria",
+          "description": "SpillSorb absorbs hydrocarbons and degrades them using aerobic bacteria."
+        },
+        "2": {
+          "title": "Degreasers with DST",
+          "description": "Ultimate 3X uses Drop Surface Tension technology to degrease without solvents."
+        },
+        "3": {
+          "title": "US EPA Listed",
+          "description": "Products listed on the US EPA's National Contingency Plan."
+        }
+      }
+    },
+    "action_field": {
+      "title": "Industrial Applications",
+      "description": "Spill Genie 3T products are applied in operations where hydrocarbons are handled and cleaning, absorption, or remediation is required."
+    },
+    "cta": {
+      "title": "Require technical assistance?",
+      "subtitle": "We evaluate your case and recommend the appropriate product and procedure.",
+      "button": "Request Feasibility Analysis"
+    },
+    "carousel": {
+      "view_pdf": "View Technical Sheet",
+      "consult": "Consult"
+    }
+  },
+  "footer": {
+    "description": "Official distributor of Spill Genie 3T in Argentina. Bio-enzymatic products for cleaning, absorption, and remediation of hydrocarbons.",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "products": {
+    "spillsorb": {
+      "nombre": "SpillSorb",
+      "descripcionCorta": "Absorbent with aerobic bacteria for hydrocarbons. Absorbs and degrades simultaneously.",
+      "descripcionLarga": "SpillSorb is a granulated absorbent containing selected aerobic bacteria to degrade hydrocarbons. It is applied over the spill, absorbs the contaminant, and the bacteria initiate in-situ biodegradation. Compatible with soils, paved surfaces, and marine environments. Listed on the US EPA's NCP.",
+      "aplicaciones": ["Petrochemical Industry", "Gas Stations", "Mechanic Shops", "Marine Spills"]
+    },
+    "ultimate-3x": {
+      "nombre": "Ultimate 3X",
+      "descripcionCorta": "Bio-enzymatic degreaser with DST technology. Removes grease without solvents.",
+      "descripcionLarga": "Ultimate 3X is a concentrated degreaser that uses Drop Surface Tension (DST) technology to penetrate and lift grease and hydrocarbons from surfaces without the use of solvents. It works cold and does not require rinsing with hot water. Biodegradable and safe for use in areas with drains.",
+      "aplicaciones": ["Industrial Plants", "Drilling Rigs", "Mechanic Shops", "General Maintenance"]
+    },
+    "greencat": {
+      "nombre": "GreenCat",
+      "descripcionCorta": "Low pH cleaner and etchant. Prepares metal surfaces for painting.",
+      "descripcionLarga": "GreenCat is a low pH cleaner and etchant designed for industrial cleaning and surface preparation. Its acidic formulation removes grease, oil, and hydrocarbons while leaving the surface ready for painting or coating. It does not damage metals or treated surfaces.",
+      "aplicaciones": ["Industrial Maintenance", "Surface Preparation", "Equipment Cleaning", "Processing Plants"]
+    },
+    "pull-it-out": {
+      "nombre": "Pull It Out",
+      "descripcionCorta": "Dry hydrocarbon stain remover for porous and non-porous surfaces.",
+      "descripcionLarga": "Pull It Out removes dry and embedded hydrocarbon stains on porous (concrete, asphalt, stone) and non-porous surfaces. Its bio-enzymatic formulation penetrates the stain, lifts it from the surface, and degrades it. Does not require pressure washing or special equipment.",
+      "aplicaciones": ["Gas Stations", "Parking Lots", "Industrial Floors", "Pavements"]
+    }
+  },
+  "fields": {
+    "petrochemical": "Petrochemical Industry",
+    "gas_stations": "Gas Stations",
+    "mechanic_shops": "Mechanic Shops and Maintenance",
+    "drilling_rigs": "Drilling Rigs",
+    "marinas": "Marinas and Shipyards",
+    "industrial_plants": "Industrial Plants",
+    "municipal_apps": "Municipal Applications"
+  },
+  "products_page": {
+    "title": "Products",
+    "description": "Spill Genie 3T product catalog: bio-enzymatic absorbents, degreasers, cleaners, and removers for hydrocarbons.",
+    "subtitle": "Spill Genie 3T line of bio-enzymatic products for cleaning, absorption, and hydrocarbon remediation.",
+    "filters": {
+      "todos": "All",
+      "absorbente": "Absorbents",
+      "desengrasante": "Degreasers",
+      "limpiador": "Cleaners",
+      "removedor": "Removers"
+    },
+    "no_products": "No products found for the selected category.",
+    "view_all": "View all"
+  },
+  "services_page": {
+    "title": "Services",
+    "description": "Online quoting and feasibility analysis for Spill Genie 3T products in Argentina.",
+    "subtitle": "Online quoting and feasibility analysis to select the right product for your operation.",
+    "request": "Request this service",
+    "unsure": "Not sure which product you need?",
+    "unsure_desc": "Contact us and we will advise you to find the right solution for your case.",
+    "contact": "Contact Us",
+    "items": {
+      "cotizacion-online": {
+        "titulo": "Online Quoting",
+        "description": "Request a personalized quote for Spill Genie 3T products. Through the contact form, you provide detailed information about your requirement, and we respond with pricing and availability.",
+        "caracteristicas": [
+          "Personalized quoting according to volume and application",
+          "Information on available products",
+          "Logistics and delivery details"
+        ]
+      },
+      "analisis-factibilidad": {
+        "titulo": "Feasibility Analysis",
+        "description": "We evaluate your specific case and tell you which product and procedure to apply. Through the contact form, you describe the type of contaminant, volume, surface, and location, and we prepare a technical analysis.",
+        "caracteristicas": [
+          "Evaluation of the type and volume of contaminant",
+          "Product and dosage recommendation",
+          "Estimation of application times"
+        ]
+      }
+    }
+  },
+  "about_page": {
+    "title": "About Us",
+    "description": "Grupo Ambiental Sur: official distributor of Spill Genie 3T in Argentina. National coverage and exclusivity letter.",
+    "subtitle": "Official distributor of Spill Genie 3T in Argentina",
+    "start": "Start of Operations",
+    "history_body": [
+      "Grupo Ambiental Sur starts its operations in 2025 as the official distributor in Argentina of the Spill Genie 3T line, manufactured in the United States by 3T Remediation.",
+      "Our focus is the commercialization and technical advice of bio-enzymatic products for hydrocarbon cleaning, absorption, and remediation in industrial operations."
+    ],
+    "coverage": "National Coverage",
+    "coverage_desc": "We operate throughout the Argentine territory, with logistics adapted to the volume and urgency of each operation.",
+    "certified": "Certified Official Distribution",
+    "certified_desc": "We are the official distributor authorized by Spill Genie 3T to commercialize their line of bio-enzymatic products in Argentina. Spill Genie 3T products are listed in the National Contingency Plan (NCP) of the US EPA.",
+    "certified_note": "Official distribution documentation available upon request.",
+    "need_advice": "Need advice?",
+    "need_advice_desc": "Contact us for a quote or feasibility analysis of your case."
+  },
+  "contact_page": {
+    "title": "Discuss your project with our technical team",
+    "subtitle": "Our team is available to assist you with bio-enzymatic remediation and cleaning solutions.",
+    "description": "Contact Grupo Ambiental Sur for technical inquiries, quotes, and advice on biotechnological remediation.",
+    "info": "Contact Information",
+    "info_desc": "We are available to answer questions and coordinate the evaluation of your site.",
+    "address_title": "Address",
+    "address_val": "123 Biotechnology Ave\nScientific City, Zip 12345",
+    "phone_title": "Phone",
+    "email_title": "Email",
+    "hours_title": "Working Hours",
+    "hours_val": "Mon - Fri: 9:00 AM - 6:00 PM\nSaturdays: 9:00 AM - 1:00 PM",
+    "whatsapp_btn": "Contact via WhatsApp",
+    "send_inquiry": "Send your inquiry",
+    "form": {
+      "name": "Full Name *",
+      "name_placeholder": "Your name",
+      "email": "Email *",
+      "email_placeholder": "name@yourcompany.com",
+      "phone": "Phone",
+      "phone_placeholder": "+1...",
+      "company": "Company / Organization",
+      "company_placeholder": "Company name",
+      "subject": "Subject *",
+      "subject_select": "Select a subject",
+      "subject_general": "General Inquiry",
+      "subject_quote": "Quote Request",
+      "subject_support": "Technical Support",
+      "subject_other": "Other",
+      "message": "Message *",
+      "message_placeholder": "Tell us your needs in detail...",
+      "submit": "Send by Email",
+      "submit_whatsapp": "Send by WhatsApp",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We will get in touch soon.",
+      "error": "There was a problem sending your message. Please try again or write us via WhatsApp.",
+      "val_name": "Please enter your full name",
+      "val_email": "Please enter a valid email",
+      "val_subject": "Please select or type a subject",
+      "val_message": "Message must be at least 10 characters long"
+    }
+  },
+  "not_found": {
+    "title": "Page not found",
+    "description": "The requested path does not exist. Return to the home page to continue browsing Grupo Ambiental Sur.",
+    "h1": "This page does not exist",
+    "p": "The link may be outdated or the URL may have been typed incorrectly.",
+    "btn": "Back to Home"
+  }
+}
