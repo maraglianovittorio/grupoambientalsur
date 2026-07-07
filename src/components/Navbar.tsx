@@ -32,12 +32,7 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center" onClick={closeMenu}>
-            <div className="flex items-center space-x-2">
-              <img src="/logo/logo-icon.png" alt="Grupo Ambiental Sur Logo" className="w-8 h-8" />
-              <span className="text-2xl font-bold text-secondary-800 dark:text-gray-100 tracking-tight transition-colors duration-200">
-                Grupo Ambiental Sur
-              </span>
-            </div>
+            <img src="/logo/logo.jpg" alt="Grupo Ambiental Sur" className="h-14 w-auto object-contain rounded-md" />
           </Link>
           
           {/* Desktop Menu */}

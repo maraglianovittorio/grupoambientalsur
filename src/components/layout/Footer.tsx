@@ -11,9 +11,10 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <img src="/logo/logo-icon.png" alt="Grupo Ambiental Sur Logo" className="w-9 h-9" />
-              <span className="font-display text-2xl text-white">Grupo Ambiental Sur</span>
+            <div className="mb-6">
+              <Link to="/">
+                <img src="/logo/logo.jpg" alt="Grupo Ambiental Sur" className="h-16 w-auto object-contain bg-white rounded-xl p-2" />
+              </Link>
             </div>
             <p className="text-sm text-neutral-300 leading-relaxed">
               {t('footer.description')}
